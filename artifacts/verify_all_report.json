@@ -1,0 +1,55 @@
+{
+  "schema_version": "lttriskcert.verify_all_report.v1",
+  "paper": "arXiv:2110.01052",
+  "gpu_vram_mib": 0,
+  "lean": {
+    "lake_build_rc": 0,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "verify_axioms_pins": 129,
+    "challenge_pins": 60,
+    "challenge_examples": 28,
+    "golden_vectors_stdout_exact_match": true,
+    "neg_controls_total": 9,
+    "neg_controls_refuted": 9,
+    "passed": true
+  },
+  "golden_parity": {
+    "total_vectors": 144,
+    "matched_vectors": 144,
+    "scalar_comparisons": 306,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0,
+    "passed": true
+  },
+  "redteam": {
+    "classes_total": 4,
+    "classes_passed": 4,
+    "passed": true
+  },
+  "channel1_ci_fallback": {
+    "verdict": "PASS_CHANNEL1_READ_ONLY_AUDIT",
+    "external_writes": 0,
+    "passed": true
+  },
+  "dual_tcb": {
+    "tier1_spec_loc": 42,
+    "total_project_owned_loc": 6001,
+    "tier1_percent": 0.6999,
+    "vendored_canon_loc": 4806,
+    "full_repo_loc": 10807,
+    "self_test_passed": 20,
+    "self_test_total": 20,
+    "disk_receipt_parity": true,
+    "passed": true
+  },
+  "pins_and_comparator": {
+    "constellation_core_pin_ok": true,
+    "comparator_parity_ok": true,
+    "comparator_hash": "4070be9102d46a167268be535f0c4864221a12a3e7ff3cc2028447718b5ce22e",
+    "passed": true
+  },
+  "verdict": "PASS_ALL_VERIFICATION_GATES",
+  "passed": true
+}

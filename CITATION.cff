@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use LttRiskCert or its Pure-Init Lean 4.37.0 Learn then Test risk-control proofs and exact-rational reference engine, please cite it as below."
+type: software
+title: "LttRiskCert: Pure-Init Lean 4.37.0 Verification of Learn then Test Risk Control (arXiv:2110.01052)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/lttriskcert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "learn then test"
+  - "risk-controlling predictions"
+  - "multiple hypothesis testing"
+  - "sequential graphical testing"
+  - "fixed sequence testing"
+  - "Hoeffding-Bentkus"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification and
+  zero-dependency Python exact-rational / outward-interval reference engine for Anastasios N.
+  Angelopoulos, Stephen Bates, Emmanuel J. Candes, Michael I. Jordan, and Lihua Lei
+  (arXiv:2110.01052 / The Annals of Applied Statistics 2025, 19(2):1641-1662), "Learn then
+  Test: Calibrating Predictive Algorithms to Achieve Risk Control". Consumes verbatim vendored
+  ConstellationCore v1.7.0 (8/13 pillars: RatQ, RatInterval, Protocol, LinAlg, CertComb,
+  WireJson, PairwiseWitness, BugCert; 38 canon refs, 0 duplicates) to certify the master LTT
+  FWER-to-RCP reduction, multi-risk max p-value aggregation, comonotone Hoeffding-Bentkus
+  hybridization, clamped Pinsker KL and Pade tangent bounds, uniform self-normalized UCB
+  algebraic inversion, Bonferroni, single/multi-start and split fixed sequence testing, Bretz
+  Sequential Graphical Testing via operational Protocol.TransSys reachability, universal 2D
+  Hamming SGT balanced inflow, and 8 constructive BugCert failure disproofs (W1-W8). Proves
+  129 audited project-owned public theorems (13 zero-axiom [], 116 [propext], 0 Classical.choice,
+  0 Quot.sound), 28 anonymous Challenge.lean examples with 60 #guard_msgs axiom pins replayed
+  across 5/5 independent Lean 4 kernels, 9/9 lowercase failing negative controls, 144/144
+  Lean-emitted balanced golden vectors verified bit-for-bit against python/ltt_risk_engine.py
+  (306 exact scalars, r = 1.0, 0.0 drift), 4/4 adversarial red-team classes (RT1-RT4),
+  strictly read-only Channel-1 Connectome audits, and an Anti-Goodhart Dual-TCB Tier-1
+  specification boundary of 0.6999% (42 / 6,001 project-owned LOC excluding 4,806 LOC vendored
+  canon; 0.3886% across 10,807 positive full-repo LOC; 0-LOC delta vs rc). Independent personal
+  research by Jordan D. Endres with AI assistance from Gemini 4 Neon xHigh; not affiliated
+  with, endorsed by, or sponsored by the authors of arXiv:2110.01052, UC Berkeley, Stanford
+  University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.

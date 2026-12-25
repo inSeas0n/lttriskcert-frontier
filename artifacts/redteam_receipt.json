@@ -1,0 +1,79 @@
+{
+  "schema_version": "lttriskcert.redteam_receipt.v1",
+  "paper": "arXiv:2110.01052",
+  "gpu_vram_mib": 0,
+  "classes_total": 4,
+  "classes_passed": 4,
+  "classes": [
+    {
+      "class": "RT1_vshaped_ar_nonmonotone",
+      "trials": 40,
+      "grid_size": 40,
+      "n_cal": 500,
+      "alpha": 0.2,
+      "alpha_exact": "1/5",
+      "delta": 0.1,
+      "empirical_fwer": {
+        "naive_emp": 0.45,
+        "bonferroni": 0.0,
+        "fixed_seq_multi": 0.0,
+        "fallback_sgt": 0.0
+      },
+      "mean_rejected": {
+        "naive_emp": 17.4,
+        "bonferroni": 11.125,
+        "fixed_seq_multi": 10.55,
+        "fallback_sgt": 11.9
+      },
+      "mean_rightmost_endpoint": {
+        "naive_emp": 28.2,
+        "bonferroni": 25.1,
+        "fixed_seq_multi": 25.55,
+        "fallback_sgt": 25.875
+      },
+      "w4_naive_emp_breached": true,
+      "passed": true
+    },
+    {
+      "class": "RT2_multirisk_and_split_fs",
+      "w2_clean_max_rejects_null": false,
+      "w2_buggy_min_rejects_null": true,
+      "w6_clean_fs_fwer": "1/5",
+      "w6_snooped_sort_fwer": "2/5",
+      "split_fs_rejected_indices": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "class": "RT3_sgt_invariance_and_hamming",
+      "permutations_verified": 6,
+      "order_invariant": true,
+      "tie_break_agree": true,
+      "hamming_nodes_checked_N2_to_8": 119,
+      "hamming_all_exact": true,
+      "w7_overstochastic_budget": "3/20",
+      "w8_naive_13": "1/4",
+      "w8_naive_22": "1/2",
+      "passed": true
+    },
+    {
+      "class": "RT4_hb_outward_interval_and_traps",
+      "bentkus_exact_cdf_ok": true,
+      "hb_gate_accept": "CERTIFIED_REJECT",
+      "hb_gate_retain": "CERTIFIED_RETAIN",
+      "hb_gate_nan": "UNRESOLVED_NUMERICAL",
+      "ucb_gate_accept": "CERTIFIED_REJECT",
+      "ucb_gate_retain": "CERTIFIED_RETAIN",
+      "ucb_gate_nan": "UNRESOLVED_NUMERICAL",
+      "w3_clamped_kl": "0",
+      "w3_unclamped_kl": "32/25",
+      "w5_bonferroni_fwer": "0",
+      "w5_uncorrected_fwer": "3/5",
+      "passed": true
+    }
+  ],
+  "verdict": "PASS_ALL_REDTEAM",
+  "passed": true
+}

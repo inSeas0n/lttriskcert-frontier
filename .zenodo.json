@@ -1,0 +1,49 @@
+{
+  "title": "LttRiskCert: Pure-Init Lean 4.37.0 Verification of Learn then Test Risk Control (arXiv:2110.01052)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) formal verification and zero-dependency Python exact-rational / outward-interval reference engine grounded in Anastasios N. Angelopoulos, Stephen Bates, Emmanuel J. Candes, Michael I. Jordan, and Lihua Lei (<code>arXiv:2110.01052</code> / <em>The Annals of Applied Statistics</em> 2025, 19(2):1641-1662), <em>Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control</em>. Consuming <strong>8/13 pillars</strong> of verbatim vendored <code>ConstellationCore v1.7.0</code> (<code>RatQ</code>, <code>RatInterval</code>, <code>Protocol</code>, <code>LinAlg</code>, <code>CertComb</code>, <code>WireJson</code>, <code>PairwiseWitness</code>, <code>BugCert</code>; 38 canon refs, 0 duplicates), <code>LttRiskCert</code> certifies all five pillars (<code>P1</code>-<code>P5</code>): the master FWER-to-RCP theorem and multi-risk max p-value reduction, comonotone Hoeffding-Bentkus hybridization, clamped Pinsker KL and Pade tangent bounds, uniform self-normalized UCB algebraic inversion, Bonferroni, single/multi-start and split fixed sequence testing, Bretz Sequential Graphical Testing via operational <code>Protocol.TransSys</code> reachability, universal 2D Hamming SGT balanced inflow, and <strong>8</strong> constructive <code>BugCert</code> failure disproofs (<code>W1</code>-<code>W8</code>).</p><p>Across 18 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (17 project-owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code> v1.7.0), the campaign establishes <strong>129</strong> audited project-owned public theorems (<strong>13</strong> zero-axiom <code>[]</code>, <strong>116</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>), <strong>28</strong> anonymous headline restatements with <strong>60</strong> <code>#guard_msgs</code> axiom pins in <code>lean/Challenge.lean</code> replayed across <strong>5/5</strong> independent Lean 4 kernels, <strong>9/9</strong> lowercase failing negative controls under <code>lean/neg/</code>, and <strong>144/144</strong> Lean-emitted balanced golden vectors verified bit-for-bit against <code>python/ltt_risk_engine.py</code> (306 scalars, <code>r = 1.0</code>, <code>0.0</code> drift), alongside <strong>4/4</strong> adversarial red-team classes (<code>RT1</code>-<code>RT4</code>) and a strictly read-only Channel-1 Connectome LTT audit. Anti-Goodhart Dual-TCB accounting places Tier-1 specifications at <strong>0.6999%</strong> (42 / 6,001 project-owned code LOC excluding 4,806 LOC vendored canon; 10,807 positive full-repo LOC, 0.3886%; 10,834 total LOC with 0-LOC delta vs. <code>rc trust-audit boundary</code>).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon xHigh; all Lean proofs, negative controls, golden-vector parity checks, and 5-kernel replays were independently machine-verified. Not affiliated with, endorsed by, or sponsored by the authors of <code>arXiv:2110.01052</code>, UC Berkeley, Stanford University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "learn then test",
+    "risk-controlling predictions",
+    "multiple hypothesis testing",
+    "sequential graphical testing",
+    "fixed sequence testing",
+    "Hoeffding-Bentkus",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25640207",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/24-AOAS1998",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2110.01052",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

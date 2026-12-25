@@ -1,0 +1,19 @@
+# LttRiskCert — Pure-Init Lean 4.37.0 Verification of Learn then Test (`arXiv:2110.01052`)
+> Formal 5-pillar proofs (P1-P5), Bretz SGT TransSys reachability, universal Hamming inflow, 8 BugCert disproofs (W1-W8), stdlib Python exact-rational/outward-interval engine, RT1-RT4 red-team suite, and RO Channel-1 audit for Angelopoulos, Bates, Candes, Jordan & Lei (arXiv:2110.01052 / AoAS 2025), consuming 8/13 pillars of verbatim ConstellationCore v1.7.0 (RatQ, RatInterval, Protocol, LinAlg, CertComb, WireJson, PairwiseWitness, BugCert; 38 refs, 0 duplicates).
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon xHigh. Independent research; unaffiliated with authors/UCB/Stanford/Google/DeepMind/Alphabet/Springer Nature.
+> Version: `v1.0.0` (local seal) | Canon: ConstellationCore v1.7.0 (DOI 10.5281/zenodo.25640207, Concept 10.5281/zenodo.25448872)
+
+## Verified Metrics (0 B GPU)
+- Lean 4.37.0 (`lake_dir = "lean"`): 18 positive modules (17 project + 1 vendored `ConstellationCoreSingle.lean` v1.7.0; 0 Mathlib/sorry/native_decide)
+- Theorems: 129 project public (13 `[]`, 116 `[propext]`, 0 Classical.choice, 0 Quot.sound); 10 Tier-1 specs, 0 orphaned
+- Palomar `lean/Challenge.lean`: 28 `example`s, 60 `#guard_msgs` pins (11 `[]`, 49 `[propext]`); 5/5 kernels `KERNEL_PARANOID`
+- Golden parity: 144/144 balanced vectors across 8 families (306 scalars, `r = 1.0`, `max_abs_drift = 0.0`)
+- Anti-Goodhart Dual TCB (0-LOC delta vs `rc`): Tier-1 42 LOC (`0.6999% <= 5%` of 6,001 project LOC) + Tier-2 997 + Proofs 2,706 + Host 2,256; + 4,806 vendor = 10,807 (`0.3886%`); + 27 neg = 10,834 (37 files)
+- Controls: 8/8 `BugCert` W1-W8; 9/9 `lean/neg/neg_01..09_*.lean` (`rc = 1`); 20/20 AST self-tests; 4/4 `RT1-RT4`; 18/18 pytest; 0 `ruff`/`ty`; `rc reuse-audit` `PIN_VERIFIED`
+
+## Key Repo-Relative Files
+- `lean/Challenge.lean` & `lean/LttRiskCert/Spec/SecuritySpec.lean`: 60 Palomar pins & 42-LOC Tier-1 spec
+- `lean/LttRiskCert/Proofs/{LttMaster,HbUniform,FixedSequence,GraphicalTesting,CompositionalSafety}.lean`: P1-P5 proofs
+- `lean/LttRiskCert/BugInjection/LttFailureDisproofs.lean`: 8 `BugCert` constructive disproofs (W1-W8)
+- `python/{ltt_risk_engine,verify_parity,redteam_suite}.py`, `scripts/channel1_connectome_ltt_audit.py`
+- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`, `scripts/verify_all.py`, `comparator.json`, `formalization.yaml`

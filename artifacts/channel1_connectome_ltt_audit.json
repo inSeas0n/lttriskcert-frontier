@@ -1,0 +1,36 @@
+{
+  "schema_version": "lttriskcert.channel1_connectome_ltt_audit.v1",
+  "paper": "arXiv:2110.01052",
+  "zero_write_ro": true,
+  "external_writes": 0,
+  "gpu_vram_mib": 0,
+  "alpha": "1/4",
+  "delta": "1/10",
+  "grid_size": 10,
+  "ev_stream": {
+    "source_mode": "live_read_only",
+    "uri_mode": "ro",
+    "rows_resolved": 75,
+    "stream_sha256": "87a4672e4ca8cbff71e016d6b4e32d8a23cb32e5728a9f9f7e8c3772c47ff00d"
+  },
+  "reflex_stream": {
+    "source_mode": "ci_fallback_empty_proposals",
+    "proposals_count": 10,
+    "stream_sha256": "6904f29727b6390e2c1e7d2679417795bb2dddcbd3fec6510f9b03527423f5b5"
+  },
+  "single_risk_results": {
+    "bonferroni_rejected_count": 0,
+    "fixed_sequence_rejected_count": 6,
+    "multistart_fs_rejected_count": 5,
+    "fallback_sgt_rejected_count": 0,
+    "split_fs_rejected_count": 1,
+    "sgt_dominates_bonferroni": true,
+    "sgt_invariants_preserved": true
+  },
+  "multirisk_results": {
+    "multirisk_sgt_rejected_count": 0,
+    "zero_bonferroni_penalty_across_risks": true
+  },
+  "verdict": "PASS_CHANNEL1_READ_ONLY_AUDIT",
+  "passed": true
+}

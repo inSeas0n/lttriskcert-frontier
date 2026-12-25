@@ -1,0 +1,66 @@
+{
+  "schema_version": "lttriskcert.citation_audit_summary.v1",
+  "manuscript": "docs/REPORT.md",
+  "audit_tool": "citation-checker (check_existence.py --parse_model inherit --compare_model inherit)",
+  "ok": true,
+  "passed": true,
+  "status": "OK",
+  "references_total": 7,
+  "references_correct": 7,
+  "needs_web_search": 0,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "verified_references": [
+    {
+      "ref_id": "ref-1",
+      "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+      "doi": "10.1214/24-aoas1998",
+      "openalex_id": "W4410803261",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-2",
+      "title": "A graphical approach to sequentially rejective multiple test procedures",
+      "doi": "10.1002/sim.3495",
+      "openalex_id": "W2032208962",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-3",
+      "title": "Distribution-free, risk-controlling prediction sets",
+      "doi": "10.1145/3478535",
+      "openalex_id": "W3118640283",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-4",
+      "title": "Probability inequalities for sums of bounded random variables",
+      "doi": "10.1080/01621459.1963.10500830",
+      "openalex_id": "W4233413206",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-5",
+      "title": "On Hoeffding's inequalities",
+      "doi": "10.1214/009117904000000360",
+      "openalex_id": "W2037982184",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-6",
+      "title": "A fixed sequence Bonferroni procedure for testing multiple endpoints",
+      "doi": "10.1002/pst.64",
+      "openalex_id": "W2158813953",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-7",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "openalex_id": "W3178506813",
+      "status": "CORRECT"
+    }
+  ]
+}

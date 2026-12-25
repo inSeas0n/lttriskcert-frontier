@@ -1,0 +1,65 @@
+{
+  "schema_version": "lttriskcert.parity_receipt.v1",
+  "paper": "arXiv:2110.01052",
+  "golden_vectors_sha256": "cd2644c643430238345b3c5937552c588325cc9058a082704ea4913b988954bc",
+  "total_vectors": 144,
+  "checked_vectors": 144,
+  "matched_vectors": 144,
+  "scalar_comparisons": 306,
+  "agreement_rate": 1.0,
+  "pearson_r": 1.0,
+  "max_abs_drift": 0.0,
+  "per_family": {
+    "F1_master_ltt_rcp": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F2_multirisk_max_pvalue": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F3_hb_clamped_kl": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F4_uniform_ucb": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F5_bonferroni": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F6_fixed_sequence": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F7_sgt_bretz_step": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    },
+    "F8_hamming_inflow": {
+      "total": 18,
+      "matched": 18,
+      "accept": 9,
+      "reject": 9
+    }
+  },
+  "mismatches": [],
+  "verdict": "PASS_EXACT_PARITY",
+  "passed": true
+}
