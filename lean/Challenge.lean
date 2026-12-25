@@ -1,5 +1,5 @@
 /-
-  Challenge — Palomar 5-Kernel Replay Mirror for `#97 LttRiskCert-Frontier` (`arXiv:2110.01052`)
+  Challenge — Palomar 5-Kernel Replay Mirror for `#100 LttRiskCert-Frontier` (`arXiv:2110.01052`)
   Restates all headline theorems as anonymous `example`s across Pillars P1–P5 and BugInjection,
   and pins axioms strictly `<= {propext}` (0 Classical.choice, 0 Quot.sound, 0 sorryAx).
 -/

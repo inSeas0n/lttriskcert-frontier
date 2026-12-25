@@ -73,9 +73,9 @@
   "challenge_file": "lean/Challenge.lean",
   "comparator_hash": "4070be9102d46a167268be535f0c4864221a12a3e7ff3cc2028447718b5ce22e",
   "file_sha256": {
-    "lean/Challenge.lean": "a997eb03844fb7a444b685e68437a87ab2dcbb99e3c4bd6770074203578a8bb6",
+    "lean/Challenge.lean": "733fc18bc4ad9fcdf340dc4f9b0e24eff2ae5541a2ffbadd2ddfb1b63e2309c0",
     "lean/EmitGoldenVectors.lean": "660eeb10abc2c27f0aa8a8c4c4148f19f49f2a21a54b97a668647ab47f9e8c0a",
-    "lean/LttRiskCert.lean": "a63b8ae425d4db3d0d88f401c8db573f43bcc74eb3ea1050061a1c2654485e7d",
+    "lean/LttRiskCert.lean": "336fe0c004d01dc951eb4aa0a0d2989c645fc4d253b4ddfb402c2be9a79a4c15",
     "lean/LttRiskCert/BugInjection/LttFailureDisproofs.lean": "c691749687c310718a7816d542b3a9089e754ecbd0399e87dea7e1f0f1b46ee7",
     "lean/LttRiskCert/Core.lean": "ed1222950be673445af096e35968e8d355b3d6b6a9bef8a249bbbdb5ed949184",
     "lean/LttRiskCert/Proofs/CompositionalSafety.lean": "e759b87346303a484be964d01494fe7788e4c15d1e581dc9bd9a2802629573b1",

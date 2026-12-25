@@ -1,5 +1,5 @@
 /-
-  LttRiskCert — Root Barrel Module (`#97 LttRiskCert-Frontier`, `arXiv:2110.01052`)
+  LttRiskCert — Root Barrel Module (`#100 LttRiskCert-Frontier`, `arXiv:2110.01052`)
   Re-exports all 5 Pillars (`Spec/`, `Proofs/`) and `BugInjection.LttFailureDisproofs` so
   Palomar `leanexport` resolves every headline theorem and disproof constant in one pass.
   Pure Init-only Lean 4.37.0 (zero Mathlib, zero Classical.choice, zero Quot.sound, zero sorryAx).
