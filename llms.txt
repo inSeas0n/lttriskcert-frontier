@@ -1,4 +1,5 @@
 # LttRiskCert — Pure-Init Lean 4.37.0 Verification of Learn then Test (`arXiv:2110.01052`)
+> DOI (`v1.0.0`): https://doi.org/10.5281/zenodo.25647648 | Concept: https://doi.org/10.5281/zenodo.25647647
 > Formal 5-pillar proofs (P1-P5), Bretz SGT TransSys reachability, universal Hamming inflow, 8 BugCert disproofs (W1-W8), stdlib Python exact-rational/outward-interval engine, RT1-RT4 red-team suite, and RO Channel-1 audit for Angelopoulos, Bates, Candes, Jordan & Lei (arXiv:2110.01052 / AoAS 2025), consuming 8/13 pillars of verbatim ConstellationCore v1.7.0 (RatQ, RatInterval, Protocol, LinAlg, CertComb, WireJson, PairwiseWitness, BugCert; 38 refs, 0 duplicates).
 > Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon xHigh. Independent research; unaffiliated with authors/UCB/Stanford/Google/DeepMind/Alphabet/Springer Nature.
 > Version: `v1.0.0` (local seal) | Canon: ConstellationCore v1.7.0 (DOI 10.5281/zenodo.25640207, Concept 10.5281/zenodo.25448872)

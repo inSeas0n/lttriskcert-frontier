@@ -4,6 +4,14 @@ type: software
 title: "LttRiskCert: Pure-Init Lean 4.37.0 Verification of Learn then Test Risk Control (arXiv:2110.01052)"
 version: "1.0.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25647648"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25647648"
+    description: "Zenodo archival DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25647647"
+    description: "Zenodo concept DOI representing all versions (latest release)"
 license:
   - "MIT"
   - "CC0-1.0"
